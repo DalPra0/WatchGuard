@@ -1,5 +1,10 @@
 [
     {
+        "type": "System",
+        "details": "Servidor iniciado em modo WEBCAM.",
+        "timestamp": 1750270293854
+    },
+    {
         "type": "Camera",
         "details": {
             "message": "Movimento detectado (Webcam)",
